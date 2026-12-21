@@ -1,5 +1,6 @@
 # Non-Noetherianity of the Grothendieck Ring of Non-Degenerate Evolution Algebras (`arXiv:2610.22248`, Question 6, Lean 4)
 
+[![unsolved-science PR #5003](https://img.shields.io/badge/unsolved--science-PR%20%235003-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5003)
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](GrothendieckRingNotNoetherian.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
