@@ -1,6 +1,6 @@
 # Non-Noetherianity of the Grothendieck Ring of Non-Degenerate Evolution Algebras (`arXiv:2610.22248`, Question 6, Lean 4)
 
-[![unsolved-science PR #5003](https://img.shields.io/badge/unsolved--science-PR%20%235003-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5003)
+[![unsolved-science PR #5003](https://img.shields.io/badge/unsolved--science-PR%20%235003-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5003) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542781.svg)](https://doi.org/10.5281/zenodo.25542781)
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](GrothendieckRingNotNoetherian.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -56,3 +56,9 @@ Over **every** field $K$ (arbitrary characteristic, finite or infinite), the Gro
 lean GrothendieckRingNotNoetherian.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542781](https://doi.org/10.5281/zenodo.25542781)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542780](https://doi.org/10.5281/zenodo.25542780)
+- **Zenodo Record:** https://zenodo.org/record/25542781

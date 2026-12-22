@@ -1,0 +1,33 @@
+{
+  "title": "Formal Negative Resolution of Question 6 Noetherianity Subquestion (arXiv:2610.22248): Non-Noetherianity of the Grothendieck Ring of Non-Degenerate Evolution Algebras",
+  "description": "<p>This work unconditionally resolves the Noetherianity subquestion of Question 6 (<em>The Grothendieck ring</em>; FORM-20857) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking whether the Grothendieck ring <em>K</em>₀(Evoⁿᵈ(<em>K</em>)) of finite-dimensional non-degenerate evolution <em>K</em>-algebras is Noetherian. (The remaining descriptive subquestions of Question 6 remain open.)</p><p>We prove that <em>K</em>₀(Evoⁿᵈ(<em>K</em>)) is not Noetherian over any field <em>K</em> (arbitrary characteristic, finite or infinite). First, a Direct Summand Partition Theorem establishes Krull–Schmidt invariance of connected-component multiplicities. Second, for every <em>d</em> ≥ 3 we construct the <em>d</em>-dimensional non-degenerate algebra <em>P</em>(<em>d</em>) (<em>u</em>₀² = <em>u</em>₀ + <em>u</em>₁, <em>u</em>ₖ² = <em>u</em>₍ₖ₊₁₎ for 1 ≤ <em>k</em> &lt; <em>d</em> − 1, <em>u</em>₍ₔ₋₁₎² = <em>u</em>₀) and prove via a four-case digraph obstruction that no connected component of a tensor product <em>A</em> ⊗ <em>B</em> of connected algebras of dimension ≥ 2 is isomorphic to <em>P</em>(<em>d</em>). Counting 1-dimensional summands gives an augmentation ε : <em>K</em>₀(<em>K</em>) → ℤ, while counting <em>P</em>(<em>d</em>)-summands yields additive point derivations φ(<em>d</em>) : <em>K</em>₀(<em>K</em>) → ℤ at ε with φ(<em>d</em>)([<em>P</em>(<em>m</em>)]) = δ(<em>d</em>, <em>m</em>) that eventually vanish on every element. Hence the ideals <em>I</em>ₖ = ([<em>P</em>(3)], …, [<em>P</em>(<em>k</em> + 2)]) form a strictly ascending chain and ker(ε) is not finitely generated.</p><p>All proofs are formalized in <code>GrothendieckRingNotNoetherian.lean</code> (4,869 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/grothendieck-ring-not-noetherian-q6-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "Grothendieck ring",
+    "Noetherian rings",
+    "point derivations",
+    "Krull-Schmidt",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2607.15154",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
